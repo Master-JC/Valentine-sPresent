@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>For My Valentine Angelee ❤️</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+            color: #5a3d5c;
+            min-height: 100vh;
+            overflow-x: hidden;
+            transition: background 1s ease;
+            width: 100%;
+        }
+        
+        .page-container {
+            display: none;
+            max-width: min(900px, 95%);
+            margin: 0 auto;
+            padding: clamp(15px, 4vw, 30px) clamp(10px, 3vw, 20px);
+            animation: fadeIn 1s ease;
+            width: 100%;
+        }
+        
+        .active-page {
+            display: block;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        /* ===== WELCOME SCREEN ===== responsive */
+        .welcome-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(145deg, #ff8aab, #c72f6b);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        /* Gift box fully fluid */
+        .gift-box-large {
+            position: relative;
+            width: min(80vw, 380px);
+            height: min(80vw, 380px);
+            background: #fc4a6c;
+            border-radius: max(4vw, 25px) max(4vw, 25px) min(3vw, 25px) min(3vw, 25px);
+            box-shadow: 0 clamp(15px, 4vw, 25px) clamp(25px, 6vw, 40px) rgba(140, 20, 60, 0.5);
+            border: clamp(3px, 1vw, 6px) solid #fff3f3;
+            margin-bottom: clamp(20px, 5vh, 30px);
+            animation: floatGift 3s infinite ease-in-out;
+        }
+        
+        .gift-lid {
+            position: absolute;
+            width: calc(100% + 40px);
+            left: -20px;
+            height: clamp(60px, 12vw, 90px);
+            background: #fc4a6c;
+            top: clamp(-25px, -5vw, -40px);
+            border-radius: 50px 50px 20px 20px;
+            border: clamp(3px, 1vw, 6px) solid #fff3f3;
+            border-bottom: none;
+            box-shadow: 0 -8px 0 #b3204a;
+            z-index: 5;
+        }
+        
+        .ribbon-cross-vertical {
+            position: absolute;
+            width: clamp(40px, 10vw, 70px);
+            height: 100%;
+            background: #fad275;
+            left: 50%;
+            transform: translateX(-50%);
+            box-shadow: inset -3px -3px 0 #c8963e;
+            border-left: clamp(2px, 0.8vw, 5px) solid #ffe69b;
+            border-right: clamp(2px, 0.8vw, 5px) solid #ffe69b;
+            z-index: 15;
+        }
+        
+        .ribbon-cross-horizontal {
+            position: absolute;
+            width: 100%;
+            height: clamp(40px, 10vw, 70px);
+            background: #fad275;
+            top: 50%;
+            transform: translateY(-50%);
+            box-shadow: inset -3px -3px 0 #c8963e;
+            border-top: clamp(2px, 0.8vw, 5px) solid #ffe69b;
+            border-bottom: clamp(2px, 0.8vw, 5px) solid #ffe69b;
+            z-index: 15;
+        }
+        
+        .bow-centerpiece {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: clamp(50px, 16vw, 80px);
+            height: clamp(50px, 16vw, 80px);
+            background: #ffdf99;
+            border-radius: 50%;
+            border: clamp(3px, 1vw, 6px) solid #ffeeb0;
+            box-shadow: 0 clamp(4px, 1.5vw, 8px) 0 #b87e30;
+            z-index: 20;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .open-me-button {
+            background: white;
+            border: none;
+            color: #c72f6b;
+            font-weight: 800;
+            font-size: clamp(1rem, 5vw, 1.4rem);
+            padding: clamp(8px, 2.5vw, 12px) clamp(12px, 4vw, 20px);
+            border-radius: max(30px, 5vw);
+            cursor: pointer;
+            box-shadow: 0 clamp(3px, 1vw, 5px) 0 #e0a14e, 0 8px 18px rgba(0,0,0,0.2);
+            transition: all 0.15s ease;
+            font-family: 'Poppins', sans-serif;
+            letter-spacing: 1px;
+            border: 2px solid #fff2b5;
+            line-height: 1;
+            white-space: nowrap;
+        }
+        
+        .open-me-button:active {
+            transform: translateY(4px);
+            box-shadow: 0 2px 0 #e0a14e;
+        }
+        
+        @keyframes floatGift {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+            100% { transform: translateY(0); }
+        }
+        
+        .welcome-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: clamp(2.5rem, 10vw, 4rem);
+            color: white;
+            text-shadow: 2px 2px 0 #a01d4c;
+            margin-bottom: 8px;
+            line-height: 1.2;
+            padding: 0 10px;
+        }
+        
+        .welcome-subtitle {
+            font-size: clamp(1rem, 4vw, 1.4rem);
+            color: #fff2e0;
+            max-width: 600px;
+            padding: 0 15px;
+        }
+        
+        /* page content responsive */
+        .page-content {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: clamp(20px, 5vw, 30px);
+            padding: clamp(25px, 6vw, 50px) clamp(15px, 4vw, 40px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            width: 100%;
+        }
+        
+        .page-content::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 12px;
+            background: linear-gradient(90deg, #d32f75, #ff6b9d, #ffafbd);
+        }
+        
+        .page-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: clamp(2.5rem, 8vw, 3.8rem);
+            color: #d32f75;
+            margin-bottom: clamp(15px, 4vh, 30px);
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+            word-break: break-word;
+        }
+        
+        .page-subtitle {
+            font-size: clamp(1rem, 3.5vw, 1.4rem);
+            color: #7a4b7c;
+            margin-bottom: clamp(25px, 5vh, 40px);
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+            padding: 0 5px;
+        }
+        
+        .flower-intro-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: clamp(15px, 4vw, 30px);
+            margin-top: 20px;
+        }
+        
+        .flower-item {
+            background: white;
+            border-radius: 20px;
+            padding: clamp(15px, 4vw, 25px);
+            width: clamp(160px, 45%, 220px);
+            min-width: 140px;
+            flex: 0 1 auto;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            transition: all 0.5s ease;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        
+        .flower-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .flower-icon {
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            color: #ff6b9d;
+            margin-bottom: 10px;
+            height: auto;
+            min-height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .flower-name {
+            font-size: clamp(1.2rem, 4vw, 1.4rem);
+            font-weight: 700;
+            color: #d32f75;
+            margin-bottom: 8px;
+        }
+        
+        .flower-meaning {
+            font-size: clamp(0.85rem, 2.8vw, 1rem);
+            color: #7a4b7c;
+            line-height: 1.5;
+        }
+        
+        .her-profile {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: clamp(25px, 5vh, 40px);
+            margin-top: 10px;
+        }
+        
+        .name-display {
+            background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+            padding: clamp(20px, 5vw, 30px) clamp(25px, 8vw, 60px);
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            max-width: 550px;
+        }
+        
+        .her-name {
+            font-family: 'Dancing Script', cursive;
+            font-size: clamp(2.8rem, 12vw, 4.5rem);
+            color: #d32f75;
+            position: relative;
+            z-index: 1;
+            text-shadow: 2px 2px 0px rgba(255, 255, 255, 0.8);
+            word-break: break-word;
+        }
+        
+        .name-meaning {
+            font-size: clamp(1rem, 3.5vw, 1.3rem);
+            color: #7a4b7c;
+            margin-top: 8px;
+            font-style: italic;
+        }
+        
+        .picture-frame {
+            width: min(70vw, 300px);
+            height: min(70vw, 300px);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            border: clamp(8px, 2.5vw, 15px) solid white;
+            background: #f9f9f9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        #herPicture {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .letter-container {
+            background: #fff9fb;
+            border-radius: 20px;
+            padding: clamp(20px, 5vw, 40px);
+            margin: 20px 0;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            text-align: left;
+            border: 2px dashed #ffc3a0;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            width: 100%;
+        }
+        
+        .letter-content {
+            font-size: clamp(1rem, 3.5vw, 1.3rem);
+            line-height: 1.8;
+            color: #5a3d5c;
+            word-break: break-word;
+        }
+        
+        .letter-signature {
+            font-family: 'Dancing Script', cursive;
+            font-size: clamp(1.8rem, 6vw, 2.5rem);
+            color: #d32f75;
+            text-align: right;
+            margin-top: 30px;
+        }
+        
+        .surprise-container {
+            margin: 20px 0;
+            position: relative;
+            min-height: 400px;
+            height: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .surprise-box {
+            width: min(50vw, 200px);
+            height: min(50vw, 200px);
+            background: linear-gradient(135deg, #ff6b9d, #d32f75);
+            border-radius: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 20px 40px rgba(211, 47, 117, 0.3);
+            transition: all 0.5s ease;
+            position: relative;
+            z-index: 2;
+            padding: 15px;
+        }
+        
+        .surprise-box.open {
+            transform: scale(0.1);
+            opacity: 0;
+        }
+        
+        .gift-icon {
+            font-size: clamp(2.5rem, 10vw, 5rem);
+            color: white;
+            margin-bottom: 10px;
+        }
+        
+        .surprise-text {
+            font-size: clamp(1rem, 4vw, 1.5rem);
+            color: white;
+            font-weight: 700;
+            text-align: center;
+        }
+        
+        .surprise-reveal {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 1s ease;
+            z-index: 1;
+            pointer-events: none;
+        }
+        
+        .surprise-reveal.visible {
+            opacity: 1;
+            pointer-events: none;
+        }
+        
+        .surprise-message {
+            font-family: 'Dancing Script', cursive;
+            font-size: clamp(2rem, 6vw, 3rem);
+            color: #d32f75;
+            margin-bottom: 20px;
+            text-align: center;
+            z-index: 10;
+            padding: 0 10px;
+        }
+        
+        .flower-animation {
+            position: relative;
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            min-height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .love-flower {
+            position: relative;
+            width: min(40vw, 150px);
+            height: min(40vw, 150px);
+        }
+        
+        .flower-heart {
+            position: absolute;
+            width: 40%;
+            height: 40%;
+            background: #ff6b9d;
+            transform: rotate(45deg);
+            top: 30%;
+            left: 30%;
+            animation: heartbeat 1.5s infinite;
+        }
+        
+        .flower-heart:before,
+        .flower-heart:after {
+            content: '';
+            width: 100%;
+            height: 100%;
+            background: #ff6b9d;
+            border-radius: 50%;
+            position: absolute;
+        }
+        
+        .flower-heart:before { top: -50%; left: 0; }
+        .flower-heart:after { top: 0; left: -50%; }
+        
+        @keyframes heartbeat {
+            0%, 100% { transform: rotate(45deg) scale(1); }
+            50% { transform: rotate(45deg) scale(1.1); }
+        }
+        
+        .finale-container {
+            position: relative;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: 10px 0 30px;
+            width: 100%;
+        }
+        
+        .flower-text-canvas {
+            position: relative;
+            width: 100%;
+            max-width: 880px;
+            aspect-ratio: 880 / 360;
+            margin: 20px auto;
+            background: rgba(255, 245, 250, 0.7);
+            border-radius: min(8vw, 80px);
+            box-shadow: inset 0 0 40px rgba(255, 150, 180, 0.5);
+            border: 2px solid rgba(255,255,255,0.7);
+            overflow: visible;
+        }
+        
+        .flower-text-shape {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            filter: drop-shadow(0 6px 8px rgba(211,47,117,0.2));
+        }
+        
+        .letter-flower {
+            position: absolute;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: auto;
+            height: auto;
+            font-size: clamp(1rem, 3.5vw, 1.8rem);
+            color: #ff3366;
+            opacity: 0;
+            animation: popFlower 0.25s ease forwards;
+            transform-origin: center;
+            filter: drop-shadow(0 3px 4px rgba(230, 80, 120, 0.3));
+            pointer-events: none;
+            z-index: 15;
+            text-shadow: 1px 1px 2px white;
+            transform: translate(-50%, -50%);
+            white-space: nowrap;
+        }
+        
+        @keyframes popFlower {
+            0% { opacity: 0; transform: translate(-50%, -50%) scale(0.2) rotate(-15deg); }
+            100% { opacity: 1; transform: translate(-50%, -50%) scale(1) rotate(0deg); }
+        }
+        
+        .finale-message {
+            font-family: 'Dancing Script', cursive;
+            font-size: clamp(2.2rem, 8vw, 3.8rem);
+            color: #b81b5b;
+            text-shadow: 3px 3px 10px #fff0f5, 0 0 20px #ffb6c1;
+            margin: 20px 0;
+            text-align: center;
+            animation: glowPulse 2.2s infinite;
+            background: rgba(255,255,250,0.5);
+            padding: 10px clamp(15px, 5vw, 40px);
+            border-radius: 60px;
+            display: inline-block;
+            backdrop-filter: blur(2px);
+            max-width: 95%;
+            word-break: break-word;
+        }
+        
+        @keyframes glowPulse {
+            0% { text-shadow: 2px 2px 10px #ffe4ec, 0 0 20px #ffb6c1; }
+            50% { text-shadow: 4px 4px 18px #ff6b9d, 0 0 30px #ff2b5e; }
+            100% { text-shadow: 2px 2px 10px #ffe4ec, 0 0 20px #ffb6c1; }
+        }
+        
+        /* fixed backgrounds responsive */
+        .sakura-rain, .floating-hearts {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+        
+        .sakura-petal {
+            position: absolute;
+            width: clamp(8px, 3vw, 15px);
+            height: clamp(8px, 3vw, 15px);
+            background: #ffc8dd;
+            border-radius: 50% 50% 50% 0;
+            transform: rotate(45deg);
+            opacity: 0.8;
+            animation: sakuraFall linear infinite;
+            z-index: 5;
+        }
+        
+        @keyframes sakuraFall {
+            0% { transform: translateY(-100px) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.9; }
+            90% { opacity: 0.9; }
+            100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+        }
+        
+        .floating-heart {
+            position: absolute;
+            font-size: clamp(0.8rem, 3vw, 1.5rem);
+            color: rgba(255, 107, 157, 0.4);
+            animation: float 8s linear infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+        }
+        
+        .nav-buttons {
+            display: flex;
+            justify-content: center;
+            gap: clamp(10px, 3vw, 20px);
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        
+        .nav-btn {
+            padding: clamp(12px, 3vw, 15px) clamp(20px, 6vw, 40px);
+            border: none;
+            border-radius: 50px;
+            font-size: clamp(1rem, 3.5vw, 1.2rem);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            white-space: nowrap;
+        }
+        
+        .next-btn {
+            background: linear-gradient(135deg, #d32f75, #ff6b9d);
+            color: white;
+        }
+        
+        .back-btn {
+            background: #f0f0f0;
+            color: #7a4b7c;
+        }
+        
+        .nav-btn:active {
+            transform: translateY(-2px);
+        }
+        
+        .page-indicator {
+            display: flex;
+            justify-content: center;
+            gap: clamp(8px, 2vw, 15px);
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        
+        .page-dot {
+            width: clamp(12px, 3vw, 16px);
+            height: clamp(12px, 3vw, 16px);
+            border-radius: 50%;
+            background: #e0e0e0;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .page-dot.active {
+            background: #d32f75;
+            transform: scale(1.3);
+        }
+        
+        .image-error {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            padding: 15px;
+            text-align: center;
+            background: linear-gradient(135deg, #f8e1e7, #f9d6d0);
+        }
+        
+        .image-error-icon {
+            font-size: clamp(2rem, 10vw, 4rem);
+            color: #d32f75;
+            margin-bottom: 10px;
+        }
+        
+        .image-error-text {
+            font-size: clamp(0.9rem, 3vw, 1.2rem);
+            color: #7a4b7c;
+        }
+        
+        /* small screens touch improvements */
+        @media (max-width: 480px) {
+            .nav-btn {
+                width: 100%;
+                justify-content: center;
+            }
+            .flower-item {
+                width: 100%;
+                max-width: 280px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="sakura-rain" id="sakuraRain"></div>
+    
+    <div class="welcome-screen" id="welcomeScreen">
+        <div class="gift-box-large">
+            <div class="gift-lid"></div>
+            <div class="ribbon-cross-vertical"></div>
+            <div class="ribbon-cross-horizontal"></div>
+            <div class="bow-centerpiece">
+                <button class="open-me-button" id="startBtn">OPEN ME</button>
+            </div>
+        </div>
+        <h1 class="welcome-title">Happy Valentine's Kupal ❤️</h1>
+        <p class="welcome-subtitle">A special journey created just for you. Each page holds a piece of my heart.</p>
+    </div>
+    
+    <!-- Page 1 -->
+    <div class="page-container active-page" id="page1">
+        <div class="page-content">
+            <h1 class="page-title">The Language of Flowers</h1>
+            <p class="page-subtitle">Just as each flower has its own meaning, each moment with you has its own special place in my heart.</p>
+            
+            <div class="flower-intro-container">
+                <div class="flower-item" id="flower1"><div class="flower-icon"><i class="fas fa-spa"></i></div><div class="flower-name">Rose</div><div class="flower-meaning">Symbol of love, passion, and beauty. Like my love for you - timeless and beautiful.</div></div>
+                <div class="flower-item" id="flower2"><div class="flower-icon"><i class="fas fa-seedling"></i></div><div class="flower-name">Tulip</div><div class="flower-meaning">Represents perfect love and rebirth. Each day with you feels like a new beginning.</div></div>
+                <div class="flower-item" id="flower3"><div class="flower-icon"><i class="fas fa-leaf"></i></div><div class="flower-name">Lily</div><div class="flower-meaning">Symbol of purity and commitment. My commitment to you is as pure as a lily.</div></div>
+            </div>
+            
+            <div class="nav-buttons"><button class="nav-btn next-btn" id="toPage2">Next <i class="fas fa-arrow-right"></i></button></div>
+            <div class="page-indicator"><div class="page-dot active" data-page="1"></div><div class="page-dot" data-page="2"></div><div class="page-dot" data-page="3"></div><div class="page-dot" data-page="4"></div><div class="page-dot" data-page="5"></div></div>
+        </div>
+    </div>
+    
+    <!-- Page 2 -->
+    <div class="page-container" id="page2">
+        <div class="page-content">
+            <h1 class="page-title">The Introduction</h1>
+            <p class="page-subtitle">Most Kupal Person in the world</p>
+            <div class="her-profile">
+                <div class="name-display"><div class="her-name">Notes</div><div class="name-meaning">Wala akong mahanap na pic mo kaya ito na lang.</div></div>
+                <div class="picture-frame"><img id="herPicture" src="verykupal.jpeg" alt="My Beautiful Angelee" onerror="handleImageError()"></div>
+            </div>
+            <div class="nav-buttons"><button class="nav-btn back-btn" id="backToPage1"><i class="fas fa-arrow-left"></i> Back</button><button class="nav-btn next-btn" id="toPage3">Next <i class="fas fa-arrow-right"></i></button></div>
+            <div class="page-indicator"><div class="page-dot" data-page="1"></div><div class="page-dot active" data-page="2"></div><div class="page-dot" data-page="3"></div><div class="page-dot" data-page="4"></div><div class="page-dot" data-page="5"></div></div>
+        </div>
+    </div>
+    
+    <!-- Page 3 -->
+    <div class="page-container" id="page3">
+        <div class="page-content">
+            <h1 class="page-title">A Letter From My Heart</h1>
+            <p class="page-subtitle">Words can't fully express how I feel, but I'll try my best, nawawala pagiging astig ko nito</p>
+            <div class="letter-container">
+                <div class="letter-content">
+                    <p>Dear Kupal,</p><br>
+                    <p>As I sit down to coding this valentine's surprise, e se send ko sana sayo kagabi kaso medyo busy may major project kasi na tinatapos. Ito na seriuos mode na tayo bawal na ang kupal kupalan.</p><br>
+                    <p>For the first time i saw you sa Mac Lab checking that time kay sir Jan ng mga project. Sabi ko sa sarili ko non "Shit ang ganda" tas first empression ko pa non sayo non is nerdy na mahiyain haha lol.</p><br>
+                    <p>Then naging classmates mo yung mga friends ko non sa block 6, so ayun everyday na kitang nakikita, pero nahihiya pa me non maangas ako eh, and then yun may one time checking kay sir Francis kasama mo ata sina Gia, tas pina rush sa akin ni John Ren ta mali pala ginawa nya, di ko na sana gagawin then i saw you, sabi ko non "Ay ka group nya pala si Buff, goo na nga".</p><br>
+                    <p>Tas nakasama ko kayo last time sa may Milk Tea Bonuan, bwenas umikot pa yung jeep non ta nalagpasan ko haha lol, pero worth it naman ta andon ka, tas late na tayong umuwi non, but still one of the best memories i will never forget. Basta always choose to be happy and enjoy life</p><br>
+                    <p>Thank you for being you - perfectly, wonderfully you.</p>
+                </div>
+                <div class="letter-signature">Forever yours,<br>CDN: Master ❤️</div>
+            </div>
+            <div class="nav-buttons"><button class="nav-btn back-btn" id="backToPage2"><i class="fas fa-arrow-left"></i> Back</button><button class="nav-btn next-btn" id="toPage4">Next <i class="fas fa-arrow-right"></i></button></div>
+            <div class="page-indicator"><div class="page-dot" data-page="1"></div><div class="page-dot" data-page="2"></div><div class="page-dot active" data-page="3"></div><div class="page-dot" data-page="4"></div><div class="page-dot" data-page="5"></div></div>
+        </div>
+    </div>
+    
+    <!-- Page 4 -->
+    <div class="page-container" id="page4">
+        <div class="page-content">
+            <h1 class="page-title">A Special Surprise</h1>
+            <p class="page-subtitle">I have something special to show you, Kupal. Click the gift box to reveal your surprise!</p>
+            <div class="surprise-container">
+                <div class="surprise-box" id="surpriseBox"><div class="gift-icon"><i class="fas fa-gift"></i></div><div class="surprise-text">Click Me!</div></div>
+                <div class="surprise-reveal" id="surpriseReveal">
+                    <div class="surprise-message">My Heart Blooms For You!</div>
+                    <div class="flower-animation"><div class="love-flower"><div class="flower-heart"></div></div></div>
+                    <div class="surprise-message" style="margin-top: 20px; font-size: clamp(1.8rem,5vw,2.5rem);">You make my heart beat faster every day ❤️</div>
+                </div>
+            </div>
+            <div class="nav-buttons"><button class="nav-btn back-btn" id="backToPage3"><i class="fas fa-arrow-left"></i> Back</button><button class="nav-btn next-btn" id="toPage5">Next <i class="fas fa-arrow-right"></i></button></div>
+            <div class="page-indicator"><div class="page-dot" data-page="1"></div><div class="page-dot" data-page="2"></div><div class="page-dot" data-page="3"></div><div class="page-dot active" data-page="4"></div><div class="page-dot" data-page="5"></div></div>
+        </div>
+    </div>
+    
+    <!-- Page 5 - No buttons, just the flower message -->
+    <div class="page-container" id="page5">
+        <div class="page-content">
+            <h1 class="page-title">For You, Angelee</h1>
+            <p class="page-subtitle">A final message spelled entirely with flowers: I ❤️ U</p>
+            
+            <div class="finale-container">
+                <div class="flower-text-canvas" id="flowerTextCanvas"><div class="flower-text-shape" id="flowerTextShape"></div></div>
+                <div class="finale-message">Happy Valentine's Day! ❤️</div>
+            </div>
+            
+            <div class="page-indicator">
+                <div class="page-dot" data-page="1"></div>
+                <div class="page-dot" data-page="2"></div>
+                <div class="page-dot" data-page="3"></div>
+                <div class="page-dot" data-page="4"></div>
+                <div class="page-dot active" data-page="5"></div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <script>
+        function createFloatingHearts() {
+            const heartsContainer = document.getElementById('floatingHearts');
+            heartsContainer.innerHTML = '';
+            for (let i = 0; i < 30; i++) {
+                const heart = document.createElement('div');
+                heart.classList.add('floating-heart');
+                heart.innerHTML = '<i class="fas fa-heart"></i>';
+                heart.style.left = `${Math.random() * 100}%`;
+                heart.style.fontSize = `${0.5 + Math.random() * 1.5}rem`;
+                heart.style.animationDuration = `${5 + Math.random() * 10}s`;
+                heart.style.animationDelay = `${Math.random() * 5}s`;
+                heartsContainer.appendChild(heart);
+            }
+        }
+        
+        function createSakuraRain() {
+            const sakuraRain = document.getElementById('sakuraRain');
+            sakuraRain.innerHTML = '';
+            for (let i = 0; i < 50; i++) {
+                const petal = document.createElement('div');
+                petal.className = 'sakura-petal';
+                petal.style.left = `${Math.random() * 100}%`;
+                petal.style.animationDuration = `${5 + Math.random() * 10}s`;
+                petal.style.animationDelay = `${Math.random() * 5}s`;
+                const size = 0.5 + Math.random() * 1;
+                petal.style.width = `${size * 15}px`;
+                petal.style.height = `${size * 15}px`;
+                const pinkShades = ['#ffc8dd', '#ffafcc', '#ffb7c5', '#ffc2d1'];
+                petal.style.background = pinkShades[Math.floor(Math.random() * pinkShades.length)];
+                sakuraRain.appendChild(petal);
+            }
+        }
+        
+        function buildPerfectFlowerIHeartU() {
+            const container = document.getElementById('flowerTextShape');
+            const canvas = document.getElementById('flowerTextCanvas');
+            if (!container || !canvas) return;
+            
+            container.innerHTML = '';
+            
+            // Get canvas dimensions
+            const rect = canvas.getBoundingClientRect();
+            const canvasWidth = rect.width;
+            const canvasHeight = rect.height;
+            
+            if (canvasWidth === 0 || canvasHeight === 0) return;
+            
+            // Calculate scale based on canvas size (reference size: 880x360)
+            const scale = Math.min(canvasWidth / 880, canvasHeight / 360);
+            
+            // Calculate offsets to center the design
+            const designWidth = 880 * scale;
+            const designHeight = 360 * scale;
+            const xOffset = (canvasWidth - designWidth) / 2;
+            const yOffset = (canvasHeight - designHeight) / 2;
+            
+            const points = [];
+            const icons = ["fa-heart", "fa-spa", "fa-seedling", "fa-leaf", "fa-star", "fa-gem"];
+            
+            // Helper function to add points with some randomness
+            function addPoints(x, y, count = 1, spread = 0) {
+                for (let i = 0; i < count; i++) {
+                    points.push({
+                        x: x + (Math.random() - 0.5) * spread,
+                        y: y + (Math.random() - 0.5) * spread
+                    });
+                }
+            }
+            
+            // Letter "I" - vertical line
+            for (let y = 50; y <= 300; y += 8) {
+                for (let w = -12; w <= 12; w += 4) {
+                    addPoints(
+                        xOffset + 120 * scale + w * scale,
+                        yOffset + y * scale,
+                        1,
+                        3
+                    );
+                }
+            }
+            
+            // "I" horizontal bars (top and bottom)
+            for (let x = 70; x <= 170; x += 6) {
+                addPoints(xOffset + x * scale, yOffset + 40 * scale, 2, 4);
+                addPoints(xOffset + x * scale, yOffset + 320 * scale, 2, 4);
+            }
+            
+            // Heart shape using parametric equation
+            for (let t = 0; t <= Math.PI * 2; t += 0.05) {
+                const x = 16 * Math.pow(Math.sin(t), 3);
+                const y = 13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t);
+                addPoints(
+                    xOffset + 440 * scale + x * 9 * scale,
+                    yOffset + 180 * scale - y * 9 * scale,
+                    3,
+                    5
+                );
+            }
+            
+            // Fill heart interior
+            for (let i = 0; i < 150; i++) {
+                const angle = Math.random() * Math.PI * 2;
+                const r = Math.random() * 45 * scale;
+                addPoints(
+                    xOffset + 440 * scale + Math.cos(angle) * r,
+                    yOffset + 180 * scale + Math.sin(angle) * r,
+                    1,
+                    0
+                );
+            }
+            
+            // Letter "U" - left and right vertical lines
+            for (let y = 60; y <= 260; y += 8) {
+                for (let w = -8; w <= 8; w += 4) {
+                    addPoints(
+                        xOffset + 660 * scale + w * scale,
+                        yOffset + y * scale,
+                        1,
+                        3
+                    );
+                    addPoints(
+                        xOffset + 790 * scale + w * scale,
+                        yOffset + y * scale,
+                        1,
+                        3
+                    );
+                }
+            }
+            
+            // "U" bottom curve
+            for (let a = 0; a <= Math.PI; a += 0.08) {
+                const radius = 60 * scale;
+                addPoints(
+                    xOffset + 725 * scale + Math.cos(a) * radius,
+                    yOffset + 260 * scale + Math.sin(a) * radius,
+                    2,
+                    4
+                );
+            }
+            
+            // Shuffle points for random appearance
+            points.sort(() => Math.random() - 0.5);
+            
+            // Create flowers
+            points.forEach((p, i) => {
+                const div = document.createElement("div");
+                div.className = "letter-flower";
+                const icon = icons[i % icons.length];
+                div.innerHTML = `<i class="fas ${icon}"></i>`;
+                div.style.left = p.x + "px";
+                div.style.top = p.y + "px";
+                
+                // Responsive font size based on canvas width
+                const baseSize = 1.2 + Math.random() * 1.2;
+                const fontSize = baseSize * Math.min(1, canvasWidth / 500);
+                div.style.fontSize = fontSize + "rem";
+                
+                div.style.animationDelay = (i * 0.002) + "s";
+                div.style.color = `hsl(${340 + Math.random() * 20}, 80%, 65%)`;
+                
+                container.appendChild(div);
+            });
+        }
+        
+        function handleImageError() {
+            const pictureFrame = document.querySelector('.picture-frame');
+            const img = document.getElementById('herPicture');
+            if (!img) return;
+            img.style.display = 'none';
+            if (!pictureFrame.querySelector('.image-error')) {
+                const errorDiv = document.createElement('div');
+                errorDiv.className = 'image-error';
+                errorDiv.innerHTML = `<div class="image-error-icon"><i class="fas fa-heart-broken"></i></div><div class="image-error-text"><p><strong>Image not found</strong></p><p>Please add verykupal.jpeg</p></div>`;
+                pictureFrame.appendChild(errorDiv);
+            }
+        }
+        
+        const pages = document.querySelectorAll('.page-container');
+        const pageDots = document.querySelectorAll('.page-dot');
+        let currentPage = 1;
+        
+        document.getElementById('startBtn').addEventListener('click', function() {
+            document.getElementById('welcomeScreen').style.display = 'none';
+            document.body.style.background = 'linear-gradient(135deg, #ffafbd, #ffc3a0)';
+            showPage(1);
+            setTimeout(() => { document.getElementById('flower1')?.classList.add('visible'); }, 300);
+            setTimeout(() => { document.getElementById('flower2')?.classList.add('visible'); }, 600);
+            setTimeout(() => { document.getElementById('flower3')?.classList.add('visible'); }, 900);
+        });
+        
+        function showPage(pageNumber) {
+            pages.forEach(page => page.classList.remove('active-page'));
+            document.getElementById(`page${pageNumber}`).classList.add('active-page');
+            pageDots.forEach((dot, index) => { if (index === pageNumber - 1) dot.classList.add('active'); else dot.classList.remove('active'); });
+            currentPage = pageNumber;
+            if (pageNumber === 5) { 
+                // Small delay to ensure container is rendered
+                setTimeout(() => {
+                    buildPerfectFlowerIHeartU();
+                }, 50);
+                createSakuraRain(); 
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        
+        document.getElementById('surpriseBox')?.addEventListener('click', function() {
+            this.classList.add('open');
+            setTimeout(() => { document.getElementById('surpriseReveal').classList.add('visible'); }, 500);
+            for (let i = 0; i < 20; i++) {
+                const heart = document.createElement('div');
+                heart.innerHTML = '<i class="fas fa-heart" style="color:#ff6b9d;"></i>';
+                heart.style.position = 'absolute';
+                heart.style.fontSize = '1.8rem';
+                heart.style.left = '50%';
+                heart.style.top = '50%';
+                heart.style.animation = `floatSurprise 2.2s ease ${i*0.1}s forwards`;
+                const style = document.createElement('style');
+                style.textContent = `@keyframes floatSurprise { 0% { transform: translate(0,0) scale(1); opacity:1; } 100% { transform: translate(${Math.random()*200-100}px, -200px) scale(0); opacity:0; } }`;
+                document.head.appendChild(style);
+                document.querySelector('.surprise-container').appendChild(heart);
+                setTimeout(() => { if (heart.parentNode) heart.parentNode.removeChild(heart); }, 2200);
+            }
+        });
+        
+        document.getElementById('toPage2')?.addEventListener('click', () => showPage(2));
+        document.getElementById('toPage3')?.addEventListener('click', () => showPage(3));
+        document.getElementById('toPage4')?.addEventListener('click', () => showPage(4));
+        document.getElementById('toPage5')?.addEventListener('click', () => showPage(5));
+        document.getElementById('backToPage1')?.addEventListener('click', () => showPage(1));
+        document.getElementById('backToPage2')?.addEventListener('click', () => showPage(2));
+        document.getElementById('backToPage3')?.addEventListener('click', () => showPage(3));
+        document.getElementById('backToPage4')?.addEventListener('click', () => showPage(4));
+        
+        pageDots.forEach(dot => { dot.addEventListener('click', function() { showPage(parseInt(this.getAttribute('data-page'))); }); });
+        
+        window.addEventListener('load', function() {
+            createFloatingHearts(); 
+            createSakuraRain();
+            setTimeout(() => { 
+                const img = document.getElementById('herPicture'); 
+                if (img && img.naturalWidth === 0) handleImageError(); 
+            }, 500);
+        });
+        
+        // Handle resize with debounce
+        let resizeTimeout;
+        window.addEventListener('resize', function() { 
+            if (currentPage === 5) {
+                clearTimeout(resizeTimeout);
+                resizeTimeout = setTimeout(() => {
+                    buildPerfectFlowerIHeartU();
+                }, 100);
+            }
+        });
+    </script>
+</body>
+</html>
